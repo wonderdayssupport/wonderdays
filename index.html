@@ -271,7 +271,7 @@
               <div class="sticky top-24 rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
                 <div class="mb-4 flex items-center justify-between text-xs text-slate-500">
                   <span id="previewMetaLabel" class="font-semibold text-slate-700">Oversized 240 GSM • Cloud White • Size L</span>
-                  <span id="previewPriceBadge" class="rounded-full bg-rose-50 px-3 py-1 font-extrabold text-brand">₹849</span>
+                  <span id="previewPriceBadge" class="rounded-full bg-rose-50 px-3 py-1 font-extrabold text-brand">₹599</span>
                 </div>
 
                 <div class="relative mx-auto flex aspect-square max-w-[400px] items-center justify-center rounded-2xl bg-white p-4 shadow-inner">
@@ -354,14 +354,14 @@
                   <button type="button" data-fit="regular" class="fit-btn rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-left transition hover:border-slate-300">
                     <div class="flex items-center justify-between">
                       <span class="text-sm font-bold text-slate-900">Regular Fit</span>
-                      <span class="font-display font-extrabold text-slate-800">₹699</span>
+                      <span class="font-display font-extrabold text-slate-800">₹499</span>
                     </div>
                     <p class="mt-1 text-xs text-slate-500">180 GSM • Classic cut</p>
                   </button>
                   <button type="button" data-fit="oversized" class="fit-btn rounded-xl border-2 border-brand bg-rose-50/50 p-3.5 text-left transition">
                     <div class="flex items-center justify-between">
                       <span class="text-sm font-bold text-slate-900">Oversized Drop</span>
-                      <span class="font-display font-extrabold text-brand">₹849</span>
+                      <span class="font-display font-extrabold text-brand">₹599</span>
                     </div>
                     <p class="mt-1 text-xs text-slate-600">240 GSM • Heavyweight</p>
                   </button>
@@ -383,7 +383,7 @@
                     <button id="qtyPlusBtn" type="button" class="px-2 text-lg font-bold text-slate-600 hover:text-slate-950">+</button>
                   </div>
                   <button id="addToBagBtn" type="button" class="flex-1 rounded-lg bg-brand px-6 py-3.5 font-display text-sm font-extrabold uppercase tracking-wider text-white shadow-md shadow-rose-500/20 transition hover:bg-[#e6325c]">
-                    Add to Bag — ₹849
+                    Add to Bag — ₹599
                   </button>
                 </div>
               </div>
@@ -605,7 +605,7 @@
             </div>
           </div>
           <div class="text-right">
-            <div id="rzpAmountText" class="font-display text-base font-extrabold text-rose-300">₹849</div>
+            <div id="rzpAmountText" class="font-display text-base font-extrabold text-rose-300">₹599</div>
             <button id="closeRzpBtn" type="button" class="text-[11px] text-slate-400 hover:text-white">Cancel</button>
           </div>
         </div>
@@ -848,11 +848,11 @@
       ];
 
       const DRESS_TYPES = [
-        { id: 'tee', name: 'Oversized Graphic Tee', badge: '240 GSM Cotton', price: 849, mrp: 1199, rating: 4.9, reviews: 214, desc: 'Heavyweight drop-shoulder tee in 100% combed cotton with high-density DTF print.' },
-        { id: 'hoodie', name: 'Streetwear Hoodie', badge: '360 GSM Fleece', price: 1599, mrp: 2299, rating: 4.8, reviews: 168, desc: 'Cozy brushed-cotton pullover hoodie with kangaroo pocket and fade-proof anime art.' },
-        { id: 'coord', name: 'Matching Co-Ord Set', badge: 'Top + Bottoms', price: 1899, mrp: 2699, rating: 4.9, reviews: 132, desc: 'Coordinated streetwear top and relaxed bottoms styled for effortless everyday wear.' },
-        { id: 'varsity', name: 'Varsity Jacket', badge: 'Contrast Sleeves', price: 2199, mrp: 3199, rating: 4.8, reviews: 119, desc: 'Structured snap-button varsity bomber with ribbed cuffs and statement anime artwork.' },
-        { id: 'dress', name: 'Drop-Shoulder Sweatshirt', badge: '320 GSM Cotton', price: 1299, mrp: 1899, rating: 4.9, reviews: 147, desc: 'Heavyweight drop-shoulder crewneck sweatshirt in 320 GSM brushed cotton with bold anime print.' }
+        { id: 'tee', name: 'Oversized Graphic Tee', badge: '240 GSM Cotton', price: 499, mrp: 799, rating: 4.9, reviews: 214, desc: 'Heavyweight drop-shoulder tee in 100% combed cotton with high-density DTF print.' },
+        { id: 'hoodie', name: 'Streetwear Hoodie', badge: '360 GSM Fleece', price: 699, mrp: 999, rating: 4.8, reviews: 168, desc: 'Cozy brushed-cotton pullover hoodie with kangaroo pocket and fade-proof anime art.' },
+        { id: 'coord', name: 'Matching Co-Ord Set', badge: 'Top + Bottoms', price: 749, mrp: 1099, rating: 4.9, reviews: 132, desc: 'Coordinated streetwear top and relaxed bottoms styled for effortless everyday wear.' },
+        { id: 'varsity', name: 'Varsity Jacket', badge: 'Contrast Sleeves', price: 799, mrp: 1199, rating: 4.8, reviews: 119, desc: 'Structured snap-button varsity bomber with ribbed cuffs and statement anime artwork.' },
+        { id: 'dress', name: 'Drop-Shoulder Sweatshirt', badge: '320 GSM Cotton', price: 599, mrp: 899, rating: 4.9, reviews: 147, desc: 'Heavyweight drop-shoulder crewneck sweatshirt in 320 GSM brushed cotton with bold anime print.' }
       ];
 
       // Build all 25 catalog items (5 Anime Sets x 5 Dress Types)
@@ -890,7 +890,7 @@
       ];
 
       const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
-      const FIT_PRICES = { regular: 699, oversized: 849 };
+      const FIT_PRICES = { regular: 499, oversized: 599 };
 
       const state = {
         heroIdx: 0,
@@ -977,11 +977,11 @@
 
       function renderCategoryStrip() {
         const cats = [
-          { id: 'tee', label: 'Oversized Tees', sub: 'From ₹849', img: IMG.tee_pirate },
-          { id: 'hoodie', label: 'Hoodies', sub: 'From ₹1,599', img: IMG.hoodie_cream },
-          { id: 'coord', label: 'Co-Ord Sets', sub: 'From ₹1,899', img: IMG.coord_emerald },
-          { id: 'varsity', label: 'Varsity Jackets', sub: 'From ₹2,199', img: IMG.varsity_hero },
-          { id: 'dress', label: 'Sweatshirts', sub: 'From ₹1,299', img: IMG.dress_cursed },
+          { id: 'tee', label: 'Oversized Tees', sub: 'From ₹499', img: IMG.tee_pirate },
+          { id: 'hoodie', label: 'Hoodies', sub: 'From ₹699', img: IMG.hoodie_cream },
+          { id: 'coord', label: 'Co-Ord Sets', sub: 'From ₹749', img: IMG.coord_emerald },
+          { id: 'varsity', label: 'Varsity Jackets', sub: 'From ₹799', img: IMG.varsity_hero },
+          { id: 'dress', label: 'Sweatshirts', sub: 'From ₹599', img: IMG.dress_cursed },
           { id: 'custom', label: 'Your Photo', sub: 'Custom Print', img: IMG.dress_pirate }
         ];
         const el = document.getElementById('categoryStrip');
